@@ -1,39 +1,124 @@
+
 * {
     font-family: Arial, Helvetica, sans-serif;
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 30px 20px;
+    background-color: #fff0f5;
+    color: #59434d;
 }
 
 h1 {
     text-align: center;
+    color: #c76b91;
+    margin-bottom: 25px;
+}
+
+a {
+    display: inline-block;
+    color: #c45d87;
+    text-decoration: none;
+    font-weight: bold;
+    margin: 8px 5px;
+}
+
+a:hover {
+    color: #963e65;
+    text-decoration: underline;
 }
 
 form {
-    width: 400px;
-    margin: 0 auto;
+    width: 100%;
+    max-width: 450px;
+    margin: 20px auto;
+    padding: 25px;
+    background-color: #ffffff;
+    border: 1px solid #f5c6d7;
+    border-radius: 15px;
+    box-shadow: 0 4px 12px rgba(190, 110, 145, 0.12);
 }
 
 .form-control {
     display: flex;
     flex-direction: column;
-    margin-bottom: 10px;
+    margin-bottom: 18px;
 }
 
 .form-control label {
     font-weight: bold;
-    margin-bottom: 3px;
+    margin-bottom: 7px;
+    color: #9f5875;
 }
 
 .form-control input {
-    padding: 5px;
+    padding: 12px;
+    border: 1px solid #edbfd0;
+    border-radius: 8px;
+    outline: none;
+    background-color: #fffafd;
+    color: #59434d;
 }
 
-h2 {
-    text-align: center;
+.form-control input:focus {
+    border-color: #d77da1;
+    box-shadow: 0 0 5px rgba(215, 125, 161, 0.3);
 }
 
-h2 + p {
-    text-align: center;
+input[type="submit"] {
+    padding: 11px 20px;
+    border: none;
+    border-radius: 8px;
+    background-color: #d982a5;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
 }
 
-.livros {
-    text-align: center;
+input[type="submit"]:hover {
+    background-color: #bd6489;
+}
+
+.books-container {
+    width: 100%;
+    max-width: 650px;
+    margin: 25px auto;
+}
+
+.books-container > div {
+    background-color: #ffffff;
+    border: 1px solid #f3c8d8;
+    border-radius: 12px;
+    padding: 15px 20px;
+    margin-bottom: 15px;
+    box-shadow: 0 3px 10px rgba(190, 110, 145, 0.10);
+}
+
+.books-container p {
+    color: #654b57;
+    line-height: 1.6;
+}
+
+.bold {
+    color: #bd6489;
+    font-weight: bold;
+}
+
+button,
+input,
+a {
+    transition: 0.3s;
+}
+
+@media (max-width: 600px) {
+    body {
+        padding: 20px 12px;
+    }
+
+    form {
+        padding: 18px;
+    }
 }

@@ -1,20 +1,36 @@
+
 <!DOCTYPE html>
-<html lang="en">
+<html lang="pt-br">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Livros Disponíveis</title>
+    <link rel="stylesheet" href="/css/style.css">
 </head>
 <body>
     <h1>Livros Disponíveis</h1>
+
     <a href="/">Adicionar livro</a>
+
     <div class="books-container">
         {{#each books}}
             <div>
-                - {{this.id}} - <span class="bold">{{this.title}}</span>
-                - {{this.pageqty}} páginas
+                <p>
+                    - {{this.id}} -
+                    <span class="bold">{{this.title}}</span>
+                    - {{this.pageqty}} páginas
+                </p>
+
+                <a href="/books/{{this.id}}">Visualizar</a>
+
+                <a href="/books/edit/{{this.id}}">Editar</a>
+
+                <form action="/books/delete/{{this.id}}" method="POST">
+                    <input type="submit" value="Excluir">
+                </form>
             </div>
         {{/each}}
     </div>
 </body>
 </html>
+
